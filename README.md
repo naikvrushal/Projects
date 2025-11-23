@@ -1,2 +1,2 @@
 # Projects
-Weeken projetcs
+Weekend projects
